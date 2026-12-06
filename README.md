@@ -3,4 +3,11 @@
 ## What I learned 
 - What I have learned in this course is how these data tasks apply to real world healthcare. Description, prediction, and causal inference play a huge role in healthcare and help us with analysis on health issues. I have also gained skills in coding and have diverse understanding in different coding techniques. This class has also taught me the importance of knowing how and why the healthcare system works and the resources used behind them to improve overall health.
 ## Repository 
-- In my repository you'll find assignments I worked on over the course of the semester. Each assignment had a different focus for each three of the data tasks. Each tasks was focused on over the course of weeks. Each assignment had a different area of focus such as Data Cleaning & Summarization, Data Visualization, Data Preparation for Machine Learning, Model Building, and ML Model Evaluation and Explainability. Within each assignment different code is presented along with comments to demonstrate what the focus of the code was and how it was used during that week. 
+- In my repository you'll find assignments I worked on over the course of the semester. Each assignment had a different focus for each three of the data tasks. Each tasks was focused on over the course of weeks. Each assignment had a different area of focus such as;
+- Data Cleaning & Summarization (https://github.com/sophiannunez18/DSC_110/blob/main/Data_Cleaning_%26_Summarization.ipynb)
+- Data Visualization (https://github.com/sophiannunez18/DSC_110/blob/main/Intro_to_Python.ipynb)
+- Data Preparation for Machine Learning (https://github.com/sophiannunez18/DSC_110/blob/main/ML_Data_Prep.ipynb)
+- Model Building ((https://github.com/sophiannunez18/DSC_110/blob/main/ML_Model_Building.ipynb)
+- ML Model Evaluation and Explainability
+(https://github.com/sophiannunez18/DSC_110/blob/main/ML_Evaluation_Explainability.ipynb)
+Within each assignment different code is presented along with comments to demonstrate what the focus of the code was and how it was used during that week. 
